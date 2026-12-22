@@ -28,8 +28,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: projetointegradorunivesp005@gmail.com
-    password: fksphfwfcvoaqjzr
+    username: ${EMAIL_USERNAME}
+    password: ${EMAIL_PASSWORD}
     protocol: smtp
     default-encoding: UTF-8
     properties:
